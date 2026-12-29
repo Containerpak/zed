@@ -4,7 +4,7 @@
   "name": "Zed",
   "description": "Edit code with a high-performance collaborative editor.",
   "version": "1.19.2",
-  "image": "ghcr.io/containerpak/zed@sha256:caf31586f49fd49b01555579a6e82f21c15d08c0c1f6d39633eae509750deff1",
+  "image": "ghcr.io/containerpak/zed@sha256:3c20d737f6f977d5b1df0f6a63b8f0c0d183241f0164a64b01254eb2a5dbfbc8",
   "binaries": [
     "/usr/bin/zed"
   ],
